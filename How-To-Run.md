@@ -41,7 +41,7 @@ e.g `g++ -std=c++11 -o generate Level_Scheme_Latex_Generator.C`
 
 Run with: `./<executable_name> -l <Levels_List_Data_Filename.txt> -t <Transitions_List_Data_Filename.txt> -max <Maximum Energy of Level Scheme> -of <Output_Filename.txt> -thicc <Desired Maximum Thickness>`
 
-e.g `./generate -l Example_Levels.txt -t Example_Transitions.txt -max 2000.0 -of Example_Latex.txt -thicc 600`
+e.g `./generate -l Example_Levels.txt -t Example_Transitions.txt -max 2000.0 -of Example_Latex.txt -thicc 60`
 
 
 ## Additional Notes:
